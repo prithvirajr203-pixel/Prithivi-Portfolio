@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import ProjectMedia from "./ProjectMedia.jsx";
 
@@ -11,12 +12,11 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
       whileHover={{ y: -6 }}
       className="group flex flex-col rounded-2xl overflow-hidden bg-surface border border-line hover:border-gold/60 transition-colors duration-300"
     >
-      {/* Project Media */}
+      {/* Project Preview Image */}
       <div className="aspect-video overflow-hidden">
         <div className="w-full h-full transition-transform duration-500 group-hover:scale-105">
           <ProjectMedia
             image={project.image}
-            video={project.video}
             alt={project.title}
           />
         </div>
@@ -48,7 +48,6 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
           </p>
         )}
 
-        {/* Technologies */}
         <div className="flex flex-wrap gap-2 mb-5 mt-auto">
           {project.technologies?.slice(0, 5).map((tech) => (
             <span
@@ -60,7 +59,6 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
           ))}
         </div>
 
-        {/* View Project */}
         <button
           type="button"
           onClick={() => onSelect(project)}

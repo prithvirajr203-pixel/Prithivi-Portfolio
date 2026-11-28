@@ -1,7 +1,11 @@
+
 import { motion } from "framer-motion";
 import ProjectMedia from "./ProjectMedia.jsx";
 
 export default function ClientProjectCard({ project, onOpenDetail }) {
+  const projectLink = project.projectUrl || project.liveUrl;
+  const projectTags = project.tags || project.technologies || [];
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }}
@@ -11,39 +15,79 @@ export default function ClientProjectCard({ project, onOpenDetail }) {
       whileHover={{ y: -6 }}
       className="group grid md:grid-cols-2 rounded-2xl overflow-hidden bg-surface border border-line hover:border-gold/60 transition-colors duration-300"
     >
+      {/* Project preview image only */}
       <button
+        type="button"
         onClick={() => onOpenDetail(project)}
-        className="aspect-video md:aspect-auto text-left"
+        className="aspect-video md:aspect-auto text-left overflow-hidden"
         aria-label={`View details for ${project.title}`}
       >
         <div className="w-full h-full transition-transform duration-500 group-hover:scale-105">
-          <ProjectMedia image={project.image} video={project.video} alt={project.title} />
+          <ProjectMedia
+            image={project.image}
+            alt={project.title}
+          />
         </div>
       </button>
 
+      {/* Project information */}
       <div className="p-7 flex flex-col justify-center">
-        <p className="text-[11px] tracking-[0.16em] text-gold mb-2">{project.category.toUpperCase()}</p>
-        <h3 className="font-display text-2xl md:text-3xl text-offwhite mb-2">{project.title}</h3>
-        <p className="text-sm text-silver leading-relaxed mb-3">{project.description}</p>
-        <p className="text-xs text-muted mb-5">{project.role}</p>
+        <p className="text-[11px] tracking-[0.16em] text-gold mb-2">
+          {project.category?.toUpperCase()}
+        </p>
+
+        <h3 className="font-display text-2xl md:text-3xl text-offwhite mb-2">
+          {project.title}
+        </h3>
+
+        <p className="text-sm text-silver leading-relaxed mb-3">
+          {project.description}
+        </p>
+
+        {project.role && (
+          <p className="text-xs text-muted mb-5">
+            {project.role}
+          </p>
+        )}
 
         <div className="flex flex-wrap gap-2 mb-6">
-          {project.tags.map((tag) => (
-            <span key={tag} className="text-[11px] px-2.5 py-1 rounded-full border border-line text-silver">
+          {projectTags.map((tag) => (
+            <span
+              key={tag}
+              className="text-[11px] px-2.5 py-1 rounded-full border border-line text-silver"
+            >
               {tag}
             </span>
           ))}
         </div>
 
-        <a
-          href={project.liveUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 text-sm text-silver-light hover:text-gold transition-colors w-fit"
+        {project.metric && (
+          <p className="text-xs text-muted mb-5">
+            {project.metric}
+          </p>
+        )}
+
+        {projectLink && (
+          <a
+            href={projectLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-silver-light hover:text-gold transition-colors w-fit"
+          >
+            {project.id === "instagram-ai-agent"
+              ? "Visit Instagram Profile"
+              : "View Live Project"}
+            <span>→</span>
+          </a>
+        )}
+
+        <button
+          type="button"
+          onClick={() => onOpenDetail(project)}
+          className="text-left text-sm text-silver-light hover:text-gold mt-4 w-fit"
         >
-          View Live Project
-          <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-        </a>
+          View Details →
+        </button>
       </div>
     </motion.div>
   );

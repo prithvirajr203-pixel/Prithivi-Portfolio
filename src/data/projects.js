@@ -1,4 +1,26 @@
+
 export const projects = [
+  {
+    id: "instagram-ai-agent",
+    title: "Instagram AI Agent — OMNERA",
+    category: "Agentic AI / Social Media Automation",
+    description:
+      "Automates Instagram content creation and publishing using Groq AI, n8n, and Python. Generates captions, hashtags, and images, sends Telegram approval notifications, and publishes approved posts through the Instagram Graph API.",
+    technologies: [
+      "n8n",
+      "Groq AI",
+      "Python",
+      "Flask",
+      "Telegram API",
+      "Instagram Graph API",
+      "ImgBB API",
+    ],
+    metric: "Fully Working — Automated Instagram Publishing",
+    image: "/images/projects/omnera-instagram.png",
+    video: null,
+    projectUrl: "https://www.instagram.com/omnera_official/",
+  },
+
   {
     id: "it-support-automation",
     title: "AI-Powered IT Support Ticket Automation",
@@ -7,27 +29,11 @@ export const projects = [
       "Automates IT support requests by using AI to understand, classify, route, and track tickets.",
     technologies: ["n8n", "Groq", "Webhooks", "REST APIs", "MongoDB"],
     metric: "6 connected workflows",
-    image: "/images/projects/it-support.png",
+    image: "/images/projects/IT Support.png",
     video: "/videos/projects/IT%20support.mp4",
   },
 
-  {
-    id: "scamshield-ai",
-    title: "ScamShield AI",
-    category: "AI Agent / AI Automation",
-    description:
-      "Uses AI to analyze suspicious content and provide a clear risk assessment.",
-    technologies: [
-      "AI Agents",
-      "Groq",
-      "n8n",
-      "Webhooks",
-      "REST APIs",
-    ],
-    metric: null,
-    image: "/images/projects/scamshield.png",
-    video: "/videos/projects/scamshield-demo.mp4",
-  },
+
 
   {
     id: "gesture-yolo",
@@ -44,7 +50,7 @@ export const projects = [
       "PyAutoGUI",
     ],
     metric: "1st Prize — TECHAURORA 2.0",
-    image: "/images/projects/gesture-yolo.png",
+    image: "/images/projects/Gesture YOLO.png",
     video: "/videos/projects/geture%20yolo.mp4",
   },
 
@@ -61,11 +67,7 @@ export const projects = [
       "Data Processing",
     ],
     metric: null,
-
-    // Your actual image
     image: "/images/projects/staff%209.png",
-
-    // No video for this project
     video: null,
   },
 ];
