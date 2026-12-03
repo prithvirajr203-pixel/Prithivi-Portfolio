@@ -1,11 +1,12 @@
+
 import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import useReducedMotion from "../hooks/useReducedMotion.js";
 
-const PHOTO_SRC = "/images/profile/profile-photo.jpeg";
+const PHOTO_SRC = "/images/profile/Photo.jpeg";
 
 export default function ProfilePhoto({
-  size = "w-60 h-72 md:w-64 md:h-80",
+  size = "w-40 h-50 md:w-48 md:h-60",
 }) {
   const [exists, setExists] = useState(true);
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
@@ -48,6 +49,7 @@ export default function ProfilePhoto({
       style={{ perspective: 1000 }}
       className={`relative mx-auto ${size}`}
     >
+      {/* Profile Photo Frame */}
       <motion.div
         animate={{
           rotateX: tilt.x,
@@ -58,7 +60,7 @@ export default function ProfilePhoto({
           stiffness: 120,
           damping: 14,
         }}
-        className="relative w-full h-full rounded-[2rem] border border-gold/40 bg-white shadow-gold overflow-hidden"
+        className="relative w-full h-full rounded-[2rem] border border-gold/50 shadow-gold overflow-hidden bg-black"
         style={{
           transformStyle: "preserve-3d",
         }}
@@ -66,9 +68,9 @@ export default function ProfilePhoto({
         {exists ? (
           <img
             src={PHOTO_SRC}
-            alt="R. Prithiviraj"
+            alt="R. Prithiviraj - Agentic AI Developer"
             onError={() => setExists(false)}
-            className="w-full h-full object-contain"
+            className="absolute inset-0 block w-full h-full object-cover object-center"
           />
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-surface to-black">
@@ -87,7 +89,6 @@ export default function ProfilePhoto({
                 stroke="currentColor"
                 strokeWidth="1.2"
               />
-
               <path
                 d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"
                 stroke="currentColor"
@@ -102,14 +103,22 @@ export default function ProfilePhoto({
           </div>
         )}
 
+        {/* Inner Golden Border */}
         <div
-          className="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-silver/10 pointer-events-none"
+          className="absolute inset-0 rounded-[2rem] border border-gold/20 pointer-events-none"
           aria-hidden="true"
         />
       </motion.div>
 
+      {/* Outer Frame */}
       <div
         className="absolute -inset-3 rounded-[2.5rem] border border-line -z-10"
+        aria-hidden="true"
+      />
+
+      {/* Golden Glow */}
+      <div
+        className="absolute -inset-4 rounded-[2.5rem] bg-gold/10 blur-2xl -z-20"
         aria-hidden="true"
       />
     </motion.div>

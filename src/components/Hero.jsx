@@ -1,3 +1,4 @@
+
 import { Suspense, lazy } from "react";
 import { motion } from "framer-motion";
 import ProfilePhoto from "./ProfilePhoto.jsx";
@@ -20,9 +21,9 @@ export default function Hero() {
         <div className="order-2 lg:order-1">
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left gap-6">
 
-            {/* Profile Photo */}
+            {/* Profile Photo - Original 4:5 Ratio */}
             <div className="mb-2">
-              <ProfilePhoto size="w-40 h-40 md:w-48 md:h-48" />
+              <ProfilePhoto size="w-40 h-50 md:w-48 md:h-60" />
             </div>
 
             {/* Name */}
