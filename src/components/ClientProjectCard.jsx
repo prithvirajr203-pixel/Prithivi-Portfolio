@@ -13,7 +13,7 @@ export default function ClientProjectCard({ project, onOpenDetail }) {
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.6 }}
       whileHover={{ y: -6 }}
-      className="group grid md:grid-cols-2 rounded-2xl overflow-hidden bg-surface border border-line hover:border-gold/60 transition-colors duration-300"
+      className="group grid overflow-hidden rounded-2xl border border-white/10 bg-[#111111] shadow-lg shadow-black/20 transition-all duration-300 hover:border-amber-400/60 md:grid-cols-2"
     >
       {/* Project preview image only */}
       <button
@@ -54,7 +54,7 @@ export default function ClientProjectCard({ project, onOpenDetail }) {
           {projectTags.map((tag) => (
             <span
               key={tag}
-              className="text-[11px] px-2.5 py-1 rounded-full border border-line text-silver"
+              className="rounded-full border border-white/[0.07] bg-white/[0.035] px-2.5 py-1 text-[11px] text-gray-300"
             >
               {tag}
             </span>

@@ -60,7 +60,7 @@ export default function ProfilePhoto({
           stiffness: 120,
           damping: 14,
         }}
-        className="relative w-full h-full rounded-[2rem] border border-gold/50 shadow-gold overflow-hidden bg-black"
+        className="relative h-full w-full overflow-hidden rounded-[2rem] border border-white/10 bg-[#111111] shadow-lg shadow-black/20"
         style={{
           transformStyle: "preserve-3d",
         }}
@@ -73,7 +73,7 @@ export default function ProfilePhoto({
             className="absolute inset-0 block w-full h-full object-cover object-center"
           />
         ) : (
-          <div className="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-surface to-black">
+          <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-[#111111]">
             <svg
               width="46"
               height="46"
@@ -105,7 +105,7 @@ export default function ProfilePhoto({
 
         {/* Inner Golden Border */}
         <div
-          className="absolute inset-0 rounded-[2rem] border border-gold/20 pointer-events-none"
+          className="pointer-events-none absolute inset-0 rounded-[2rem] border border-white/10"
           aria-hidden="true"
         />
       </motion.div>
@@ -118,7 +118,7 @@ export default function ProfilePhoto({
 
       {/* Golden Glow */}
       <div
-        className="absolute -inset-4 rounded-[2.5rem] bg-gold/10 blur-2xl -z-20"
+        className="absolute -inset-4 -z-20 rounded-[2.5rem] bg-amber-400/[0.04] blur-2xl"
         aria-hidden="true"
       />
     </motion.div>

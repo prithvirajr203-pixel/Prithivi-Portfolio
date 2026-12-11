@@ -5,38 +5,34 @@ export default {
     extend: {
       colors: {
         black: "#000000",
-        background: "#050505",
-        surface: "#0B0B0B",
-        "surface-light": "#151515",
+        background: "#080808",
+        surface: "#111111",
+        "surface-light": "#171717",
         gold: {
-          DEFAULT: "#D4AF37",
-          bright: "#F5C542",
-          dark: "#9C7418",
+          DEFAULT: "#F5C542",
+          bright: "#FBBF24",
         },
         silver: {
-          DEFAULT: "#C0C0C0",
-          light: "#E5E5E5",
+          DEFAULT: "#A1A1AA",
+          light: "#D4D4D8",
         },
-        offwhite: "#F5F5F5",
-        muted: "#999999",
-        line: "#292929",
+        offwhite: "#FFFFFF",
+        muted: "#71717A",
+        line: "rgba(255, 255, 255, 0.10)",
       },
       fontFamily: {
         display: ["'Cormorant Garamond'", "serif"],
         sans: ["'Inter'", "sans-serif"],
         mono: ["'JetBrains Mono'", "monospace"],
       },
-      backgroundImage: {
-        "gold-gradient": "linear-gradient(135deg, #F5C542 0%, #D4AF37 50%, #9C7418 100%)",
-      },
       boxShadow: {
-        gold: "0 0 40px -10px rgba(212,175,55,0.35)",
-        "gold-sm": "0 0 20px -8px rgba(212,175,55,0.4)",
+        gold: "0 10px 24px -16px rgba(0,0,0,0.2)",
+        "gold-sm": "0 6px 16px -12px rgba(0,0,0,0.2)",
       },
       keyframes: {
         pulseGold: {
-          "0%, 100%": { opacity: 1, boxShadow: "0 0 0 0 rgba(212,175,55,0.55)" },
-          "50%": { opacity: 0.6, boxShadow: "0 0 0 6px rgba(212,175,55,0)" },
+          "0%, 100%": { opacity: 1, boxShadow: "0 0 0 0 rgba(245,197,66,0.35)" },
+          "50%": { opacity: 0.6, boxShadow: "0 0 0 6px rgba(245,197,66,0)" },
         },
         float: {
           "0%, 100%": { transform: "translateY(0px)" },

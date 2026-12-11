@@ -18,7 +18,7 @@ export default function AIStack() {
   const positions = layout(constellation.length, 42);
 
   return (
-    <section className="relative py-24 md:py-32 border-t border-line">
+    <section className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -28,8 +28,8 @@ export default function AIStack() {
           className="max-w-xl mb-12"
         >
           <p className="text-xs tracking-[0.2em] text-gold mb-3">TECHNOLOGY</p>
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite">
-            The stack behind every agent
+          <h2 className="font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">
+            The stack behind <span className="text-amber-400">every agent</span>
           </h2>
         </motion.div>
 
@@ -42,7 +42,7 @@ export default function AIStack() {
                 y1="50"
                 x2={p.x}
                 y2={p.y}
-                stroke={active === constellation[i].id ? "#D4AF37" : "#292929"}
+                stroke={active === constellation[i].id ? "#F5C542" : "rgba(255,255,255,0.10)"}
                 strokeWidth={active === constellation[i].id ? 0.4 : 0.25}
               />
             ))}
@@ -50,8 +50,8 @@ export default function AIStack() {
 
           {/* Center node */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-            <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-surface border border-gold flex items-center justify-center text-center shadow-gold-sm">
-              <span className="text-[10px] md:text-xs tracking-[0.1em] text-gold font-medium px-2">
+            <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#111111] border border-amber-400/60 flex items-center justify-center text-center shadow-lg shadow-black/20">
+              <span className="text-[10px] md:text-xs tracking-[0.1em] text-amber-400 font-medium px-2">
                 AI AGENT
               </span>
             </div>
@@ -75,13 +75,13 @@ export default function AIStack() {
                 <span
                   className={`block rounded-full border transition-all duration-300 ${
                     isActive
-                      ? "w-3.5 h-3.5 bg-gold border-gold shadow-gold-sm"
-                      : "w-2 h-2 bg-silver/60 border-silver/40"
+                      ? "w-3.5 h-3.5 bg-amber-400 border-amber-400 shadow-lg shadow-black/20"
+                      : "w-2 h-2 bg-gray-400/60 border-gray-400/40"
                   }`}
                 />
                 <span
                   className={`absolute left-1/2 -translate-x-1/2 mt-2 whitespace-nowrap text-[10px] md:text-xs transition-colors ${
-                    isActive ? "text-gold" : "text-muted"
+                    isActive ? "text-amber-400" : "text-gray-500"
                   }`}
                 >
                   {node.label}
@@ -91,7 +91,7 @@ export default function AIStack() {
                   <motion.div
                     initial={{ opacity: 0, y: 4 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="absolute left-1/2 -translate-x-1/2 top-full mt-6 w-40 p-3 rounded-lg bg-surface border border-gold/40 text-left z-20 pointer-events-none"
+                    className="absolute left-1/2 top-full z-20 mt-6 w-40 -translate-x-1/2 rounded-xl border border-white/10 bg-[#111111] p-3 text-left shadow-lg shadow-black/20 pointer-events-none"
                   >
                     <p className="text-xs text-offwhite mb-1">{node.label}</p>
                     <p className="text-[11px] text-silver leading-snug">{node.description}</p>

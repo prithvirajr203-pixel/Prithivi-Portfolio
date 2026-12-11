@@ -93,7 +93,7 @@ export default function ProjectMedia({
   }
 
   return (
-    <div className="w-full h-full flex items-center justify-center bg-black/30">
+    <div className="w-full h-full flex items-center justify-center bg-[#080808]">
       <span className="text-xs tracking-widest text-muted">
         PROJECT MEDIA
       </span>

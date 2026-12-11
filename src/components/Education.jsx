@@ -3,7 +3,7 @@ import { education } from "../data/achievements.js";
 
 export default function Education() {
   return (
-    <section className="relative py-24 md:py-32 border-t border-line">
+    <section className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
@@ -23,7 +23,7 @@ export default function Education() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="p-7 rounded-2xl bg-surface border border-line hover:border-gold/50 transition-colors duration-300"
+              className="rounded-2xl border border-white/10 bg-[#111111] p-7 shadow-lg shadow-black/20 transition-all duration-300 hover:border-amber-400/50"
             >
               <h3 className="font-display text-2xl md:text-3xl text-offwhite mb-1">
                 {item.degree}
@@ -32,8 +32,8 @@ export default function Education() {
                 <p className="text-silver text-base md:text-lg mb-3">{item.field}</p>
               )}
               <p className="text-muted text-sm mb-6">{item.institution}</p>
-              <div className="inline-flex items-baseline gap-2 px-5 py-2.5 rounded-full border border-gold/30">
-                <span className="text-gradient-gold font-display text-xl">{item.score}</span>
+              <div className="inline-flex items-baseline gap-2 rounded-full border border-white/10 bg-white/[0.035] px-5 py-2.5">
+                <span className="font-display text-xl text-amber-400">{item.score}</span>
                 <span className="text-xs text-muted tracking-wide">{item.scoreLabel}</span>
               </div>
             </motion.div>

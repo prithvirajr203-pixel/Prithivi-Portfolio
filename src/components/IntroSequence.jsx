@@ -49,7 +49,7 @@ export default function IntroSequence({ onDone }) {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className="fixed inset-0 z-[100] bg-black flex items-center justify-center"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-[#080808]"
         >
           <AnimatePresence mode="wait">
             {step < STEPS.length && (

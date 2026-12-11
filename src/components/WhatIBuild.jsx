@@ -55,7 +55,7 @@ const cards = [
 
 export default function WhatIBuild() {
   return (
-    <section id="about" className="relative py-24 md:py-32 border-t border-line">
+    <section id="about" className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -64,7 +64,7 @@ export default function WhatIBuild() {
           transition={{ duration: 0.6 }}
           className="max-w-xl mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite">What I build</h2>
+          <h2 className="font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">What I <span className="text-amber-400">build</span></h2>
           <p className="mt-4 text-silver text-base md:text-lg">
             Four areas of work that define how I approach AI engineering.
           </p>
@@ -79,9 +79,9 @@ export default function WhatIBuild() {
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.55, delay: i * 0.08 }}
               whileHover={{ y: -6 }}
-              className="group relative p-6 rounded-2xl bg-surface border border-line hover:border-gold/60 transition-colors duration-300"
+              className="group relative rounded-2xl border border-white/10 bg-[#111111] p-6 shadow-lg shadow-black/20 transition-all duration-300 hover:border-amber-400/60"
             >
-              <div className="w-11 h-11 rounded-lg border border-gold/40 flex items-center justify-center text-gold mb-5 group-hover:shadow-gold-sm transition-shadow">
+              <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-amber-400/40 bg-white/[0.035] text-amber-400 transition-shadow group-hover:shadow-lg group-hover:shadow-black/20">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                   {card.icon}
                 </svg>

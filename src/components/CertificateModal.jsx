@@ -52,7 +52,7 @@ export default function CertificateModal({ cert, onClose }) {
               type="button"
               onClick={onClose}
               aria-label="Close certificate preview"
-              className="absolute -top-11 right-0 w-9 h-9 rounded-full bg-black/60 border border-line flex items-center justify-center text-silver hover:text-gold hover:border-gold transition-colors"
+              className="absolute -top-11 right-0 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-[#171717] text-gray-300 transition-colors hover:border-amber-400 hover:text-amber-400"
             >
               ✕
             </button>
@@ -61,7 +61,7 @@ export default function CertificateModal({ cert, onClose }) {
             <img
               src={cert.image}
               alt={cert.title}
-              className="w-full h-auto rounded-xl border border-gold/40 shadow-gold"
+              className="h-auto w-full rounded-2xl border border-white/10 shadow-lg shadow-black/20"
             />
 
             {/* Certificate information */}

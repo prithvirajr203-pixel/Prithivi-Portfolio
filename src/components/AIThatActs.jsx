@@ -12,7 +12,7 @@ const flow = [
 
 export default function AIThatActs() {
   return (
-    <section className="relative py-28 md:py-36 border-t border-line">
+    <section className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -21,9 +21,9 @@ export default function AIThatActs() {
           transition={{ duration: 0.7 }}
           className="text-center max-w-2xl mx-auto mb-16 md:mb-24"
         >
-          <h2 className="font-display text-4xl md:text-6xl leading-tight text-offwhite">
+          <h2 className="font-display text-4xl font-bold leading-tight tracking-tight text-offwhite md:text-5xl">
             From AI that talks
-            <span className="block text-gradient-gold">to AI that acts.</span>
+            <span className="block text-amber-400">to AI that acts.</span>
           </h2>
           <p className="mt-5 text-silver text-base md:text-lg">
             An agent doesn't just generate text — it reasons, chooses tools,
@@ -42,10 +42,10 @@ export default function AIThatActs() {
                 transition={{ duration: 0.5, delay: i * 0.08 }}
                 className="flex flex-col items-center text-center gap-3 flex-1"
               >
-                <div className="w-14 h-14 rounded-full border border-gold/50 bg-surface flex items-center justify-center relative">
-                  <span className="w-2 h-2 rounded-full bg-gold" />
+                <div className="w-14 h-14 rounded-full border border-amber-400/50 bg-[#111111] flex items-center justify-center relative">
+                  <span className="w-2 h-2 rounded-full bg-amber-400" />
                   <motion.span
-                    className="absolute inset-0 rounded-full border border-gold/40"
+                    className="absolute inset-0 rounded-full border border-amber-400/40"
                     animate={{ scale: [1, 1.35], opacity: [0.5, 0] }}
                     transition={{ duration: 1.8, repeat: Infinity, delay: i * 0.25 }}
                   />
@@ -56,7 +56,7 @@ export default function AIThatActs() {
               {i < flow.length - 1 && (
                 <div className="relative h-px flex-1 -mx-1 mb-14 bg-line overflow-hidden">
                   <motion.div
-                    className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-gold to-transparent"
+                    className="absolute inset-y-0 left-0 w-1/3 bg-amber-400/60"
                     animate={{ x: ["-100%", "300%"] }}
                     transition={{ duration: 2.2, repeat: Infinity, delay: i * 0.2, ease: "linear" }}
                   />
@@ -78,13 +78,13 @@ export default function AIThatActs() {
               className="flex gap-4"
             >
               <div className="flex flex-col items-center">
-                <div className="w-10 h-10 shrink-0 rounded-full border border-gold/50 bg-surface flex items-center justify-center">
-                  <span className="w-1.5 h-1.5 rounded-full bg-gold" />
+                <div className="w-10 h-10 shrink-0 rounded-full border border-amber-400/50 bg-[#111111] flex items-center justify-center">
+                  <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
                 </div>
                 {i < flow.length - 1 && (
                   <div className="w-px flex-1 bg-line my-1 relative overflow-hidden" style={{ minHeight: "2.25rem" }}>
                     <motion.div
-                      className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-transparent via-gold to-transparent"
+                      className="absolute inset-x-0 top-0 h-1/3 bg-amber-400/60"
                       animate={{ y: ["-100%", "300%"] }}
                       transition={{ duration: 2, repeat: Infinity, delay: i * 0.2, ease: "linear" }}
                     />

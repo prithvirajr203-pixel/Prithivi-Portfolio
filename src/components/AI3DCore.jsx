@@ -3,10 +3,10 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import useReducedMotion from "../hooks/useReducedMotion.js";
 
-const GOLD = "#D4AF37";
-const GOLD_BRIGHT = "#F5C542";
-const SILVER = "#C0C0C0";
-const WHITE = "#F5F5F5";
+const GOLD = "#F5C542";
+const GOLD_BRIGHT = "#FBBF24";
+const SILVER = "#A1A1AA";
+const WHITE = "#FFFFFF";
 
 function Nodes({ count = 26, radius = 2.6, reduced }) {
   const groupRef = useRef();

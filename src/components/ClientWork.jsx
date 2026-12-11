@@ -8,7 +8,7 @@ export default function ClientWork() {
   const [selected, setSelected] = useState(null);
 
   return (
-    <section id="client-work" className="relative py-24 md:py-32 border-t border-line">
+    <section id="client-work" className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -18,8 +18,8 @@ export default function ClientWork() {
           className="max-w-xl mb-6"
         >
           <p className="text-xs tracking-[0.2em] text-gold mb-3">CLIENT &amp; FREELANCE WORK</p>
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite mb-4">
-            Real-world project experience
+          <h2 className="mb-4 font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">
+            Real-world <span className="text-amber-400">project experience</span>
           </h2>
           <p className="text-silver text-base leading-relaxed">
             Alongside my personal AI projects, I work on freelance and client

@@ -44,7 +44,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.15 }}
               className="space-y-1"
             >
-              <p className="text-lg md:text-xl text-gradient-gold font-medium tracking-wide">
+              <p className="text-lg md:text-xl text-amber-400 font-medium tracking-wide">
                 Agentic AI Developer
               </p>
 
@@ -91,7 +91,7 @@ export default function Hero() {
               {/* Explore Projects */}
               <a
                 href="#projects"
-                className="px-7 py-3 rounded-full bg-gold-gradient text-black text-sm font-medium tracking-wide hover:shadow-gold transition-shadow duration-300"
+                className="px-7 py-3 rounded-full bg-amber-400 text-black text-sm font-medium tracking-wide transition-all duration-300 hover:bg-[#F5C542] hover:shadow-lg hover:shadow-black/20"
               >
                 Explore Projects
               </a>
@@ -101,7 +101,7 @@ export default function Hero() {
                 href="/resume/R.Prithiviraj%20Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-7 py-3 rounded-full border border-silver/30 text-silver-light text-sm tracking-wide hover:border-gold hover:text-gold transition-colors duration-300"
+                className="px-7 py-3 rounded-full border border-white/10 bg-[#111111] text-gray-300 text-sm tracking-wide transition-colors duration-300 hover:border-amber-400 hover:text-amber-400"
               >
                 View Resume
               </a>

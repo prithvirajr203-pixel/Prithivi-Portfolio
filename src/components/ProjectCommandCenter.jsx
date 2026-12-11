@@ -11,7 +11,7 @@ export default function ProjectCommandCenter() {
   return (
     <section
       id="projects"
-      className="relative py-24 md:py-32 border-t border-line"
+      className="relative border-t border-line py-24"
     >
       <div className="section-max container-px">
         <motion.div
@@ -25,8 +25,8 @@ export default function ProjectCommandCenter() {
             PROJECTS
           </p>
 
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite">
-            AI systems I have built
+          <h2 className="font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">
+            <span className="text-amber-400">AI systems</span> I have built
           </h2>
         </motion.div>
 

@@ -10,7 +10,7 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.55, delay: index * 0.08 }}
       whileHover={{ y: -6 }}
-      className="group flex flex-col rounded-2xl overflow-hidden bg-surface border border-line hover:border-gold/60 transition-colors duration-300"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#111111] shadow-lg shadow-black/20 transition-all duration-300 hover:border-amber-400/60"
     >
       {/* Project Preview Image */}
       <div className="aspect-video overflow-hidden">
@@ -52,7 +52,7 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
           {project.technologies?.slice(0, 5).map((tech) => (
             <span
               key={tech}
-              className="text-[11px] px-2.5 py-1 rounded-full border border-line text-silver"
+              className="rounded-full border border-white/[0.07] bg-white/[0.035] px-2.5 py-1 text-[11px] text-gray-300"
             >
               {tech}
             </span>

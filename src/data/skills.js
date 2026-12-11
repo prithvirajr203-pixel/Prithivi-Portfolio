@@ -1,3 +1,4 @@
+
 export const skillGroups = [
   {
     title: "AI & Agentic AI",
@@ -15,11 +16,25 @@ export const skillGroups = [
   },
   {
     title: "Automation",
-    items: ["n8n", "Webhooks", "REST APIs", "HTTP Requests", "API Integration", "Workflow Orchestration"],
+    items: [
+      "n8n",
+      "Webhooks",
+      "REST APIs",
+      "HTTP Requests",
+      "API Integration",
+      "Workflow Orchestration",
+    ],
   },
   {
     title: "Programming",
-    items: ["Python", "JavaScript", "FastAPI", "Flask", "Node.js", "JSON"],
+    items: [
+      "Python",
+      "JavaScript",
+      "FastAPI",
+      "Flask",
+      "Node.js",
+      "JSON",
+    ],
   },
   {
     title: "AI / ML",
@@ -36,11 +51,23 @@ export const skillGroups = [
   },
   {
     title: "Database",
-    items: ["MongoDB", "MongoDB Atlas"],
+    items: [
+      "MongoDB",
+      "MongoDB Atlas",
+    ],
   },
   {
     title: "Tools / Cloud",
-    items: ["Git", "GitHub", "AWS", "Microsoft Azure", "VS Code", "PyCharm", "Vercel", "Netlify"],
+    items: [
+      "Git",
+      "GitHub",
+      "AWS",
+      "Microsoft Azure",
+      "VS Code",
+      "PyCharm",
+      "Vercel",
+      "Netlify",
+    ],
   },
 ];
 

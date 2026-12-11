@@ -60,7 +60,7 @@ export default function BookMockup() {
           stiffness: 100,
           damping: 14,
         }}
-        className="relative w-full rounded-lg border border-gold/50 bg-surface shadow-gold overflow-hidden"
+        className="relative w-full overflow-hidden rounded-2xl border border-white/10 bg-[#111111] shadow-lg shadow-black/20"
         style={{
           transformStyle: "preserve-3d",
         }}
@@ -79,7 +79,7 @@ export default function BookMockup() {
             className="block w-full h-auto object-contain"
           />
         ) : (
-          <div className="aspect-[2/3] w-full flex flex-col items-center justify-center gap-4 p-6 text-center bg-gradient-to-br from-surface to-black">
+          <div className="aspect-[2/3] w-full flex flex-col items-center justify-center gap-4 bg-[#111111] p-6 text-center">
             <svg
               width="40"
               height="40"
@@ -110,11 +110,11 @@ export default function BookMockup() {
         <div className="absolute left-0 top-0 bottom-0 w-2 bg-black/40 pointer-events-none" />
 
         {/* Inner highlight */}
-        <div className="absolute inset-0 rounded-lg ring-1 ring-inset ring-silver/10 pointer-events-none" />
+        <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none" />
       </motion.div>
 
       {/* Outer frame */}
-      <div className="absolute -inset-3 rounded-xl border border-line -z-10" />
+      <div className="absolute -inset-3 -z-10 rounded-2xl border border-white/10" />
     </motion.div>
   );
 }

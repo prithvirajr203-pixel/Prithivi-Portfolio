@@ -5,7 +5,7 @@ export default function AchievementSection() {
   return (
     <section
       id="achievements"
-      className="relative py-24 md:py-32 border-t border-line"
+      className="relative border-t border-line py-24"
     >
       <div className="section-max container-px">
 
@@ -20,7 +20,7 @@ export default function AchievementSection() {
             ACHIEVEMENTS
           </p>
 
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite">
+          <h2 className="font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">
             Achievements
           </h2>
         </motion.div>
@@ -33,10 +33,10 @@ export default function AchievementSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="p-5 rounded-2xl bg-surface border border-line hover:border-gold/50 transition-colors duration-300"
+              className="rounded-2xl border border-white/10 bg-[#111111] p-5 shadow-lg shadow-black/20 transition-all duration-300 hover:border-amber-400/50"
             >
               {a.image && (
-                <div className="w-full aspect-[4/3] mb-5 rounded-xl overflow-hidden bg-black/20">
+                <div className="mb-5 aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.035]">
                   <img
                     src={a.image}
                     alt={a.title}
@@ -53,7 +53,7 @@ export default function AchievementSection() {
                 </div>
               )}
 
-              <h3 className="font-display text-2xl text-gradient-gold mb-2">
+              <h3 className="mb-2 font-display text-2xl text-white">
                 {a.title}
               </h3>
 

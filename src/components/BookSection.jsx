@@ -4,7 +4,7 @@ import { book } from "../data/achievements.js";
 
 export default function BookSection() {
   return (
-    <section id="book" className="relative py-24 md:py-32 border-t border-line">
+    <section id="book" className="relative border-t border-line py-24">
       <div className="section-max container-px grid md:grid-cols-2 gap-14 items-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
@@ -22,7 +22,7 @@ export default function BookSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
         >
           <p className="text-xs tracking-[0.2em] text-gold mb-3">PUBLISHED BOOK</p>
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite mb-1">{book.title}</h2>
+          <h2 className="mb-1 font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">{book.title}</h2>
           <p className="text-silver text-base md:text-lg mb-6 italic font-display">{book.subtitle}</p>
 
           <p className="text-silver leading-relaxed mb-8">{book.description}</p>

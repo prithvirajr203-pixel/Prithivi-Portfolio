@@ -3,7 +3,7 @@ import { experience } from "../data/experience.js";
 
 export default function Experience() {
   return (
-    <section id="experience" className="relative py-24 md:py-32 border-t border-line">
+    <section id="experience" className="relative border-t border-line py-24">
       <div className="section-max container-px">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -12,7 +12,7 @@ export default function Experience() {
           transition={{ duration: 0.6 }}
           className="max-w-xl mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite">Experience</h2>
+          <h2 className="font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">Experience</h2>
           <p className="mt-4 text-silver text-base md:text-lg">
             Research and applied work across AI, machine learning and computer vision.
           </p>
@@ -40,7 +40,7 @@ export default function Experience() {
                   {role.focus.map((f) => (
                     <span
                       key={f}
-                      className="text-xs px-3 py-1 rounded-full border border-line text-silver"
+                      className="rounded-full border border-white/[0.07] bg-white/[0.035] px-3 py-1 text-xs text-gray-300"
                     >
                       {f}
                     </span>
@@ -49,7 +49,7 @@ export default function Experience() {
               )}
 
               {role.project && (
-                <div className="mt-6 p-5 rounded-xl bg-surface border border-line">
+                <div className="mt-6 rounded-2xl border border-white/10 bg-[#111111] p-5 shadow-lg shadow-black/20">
                   <p className="text-sm text-muted tracking-[0.14em] mb-1">PROJECT</p>
                   <h4 className="font-display text-xl text-offwhite mb-2">{role.project}</h4>
                   <p className="text-sm text-silver leading-relaxed mb-5">
@@ -72,7 +72,7 @@ export default function Experience() {
                       {role.techStack.map((tech) => (
                         <div
                           key={tech.name}
-                          className="p-3.5 rounded-lg bg-black/40 border border-line"
+                          className="rounded-xl border border-white/[0.07] bg-white/[0.035] p-3.5"
                         >
                           <p className="text-sm text-offwhite mb-0.5">{tech.name}</p>
                           <p className="text-xs text-muted leading-snug">{tech.note}</p>
@@ -85,7 +85,7 @@ export default function Experience() {
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-5">
                       {Object.entries(role.data).map(([key, val]) => (
                         <div key={key}>
-                          <p className="text-lg md:text-xl font-display text-gradient-gold">{val}</p>
+                          <p className="text-lg md:text-xl font-display text-amber-400">{val}</p>
                           <p className="text-[11px] text-muted mt-0.5">{humanize(key)}</p>
                         </div>
                       ))}
@@ -95,7 +95,7 @@ export default function Experience() {
                   {role.models && (
                     <div className="grid sm:grid-cols-2 gap-4 mb-5">
                       {role.models.map((model) => (
-                        <div key={model.name} className="p-4 rounded-lg bg-black/40 border border-line">
+                        <div key={model.name} className="rounded-xl border border-white/[0.07] bg-white/[0.035] p-4">
                           <p className="text-sm text-offwhite mb-2">{model.name}</p>
                           <div className="space-y-1">
                             {Object.entries(model.results).map(([k, v]) => (

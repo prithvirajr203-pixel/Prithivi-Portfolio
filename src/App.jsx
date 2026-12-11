@@ -1,3 +1,6 @@
+
+import { useEffect, useState } from "react";
+
 import IntroSequence from "./components/IntroSequence.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
@@ -16,12 +19,40 @@ import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 
 export default function App() {
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem("portfolio-theme") || "dark";
+    } catch {
+      return "dark";
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+
+    try {
+      localStorage.setItem("portfolio-theme", theme);
+    } catch {
+      // Storage may be unavailable in some browsers.
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((current) =>
+      current === "dark" ? "light" : "dark"
+    );
+  };
+
   return (
-    <div className="relative bg-background min-h-screen">
+    <div className="theme-root relative min-h-screen bg-background">
       <div className="noise-overlay" />
+
       <IntroSequence />
 
-      <Navbar />
+      <Navbar
+        theme={theme}
+        onToggleTheme={toggleTheme}
+      />
 
       <main>
         <Hero />

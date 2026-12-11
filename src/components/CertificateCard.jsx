@@ -10,15 +10,15 @@ export default function CertificateCard({ cert, active, onImageClick }) {
         opacity: active ? 1 : 0.55,
       }}
       transition={{ duration: 0.4 }}
-      className={`flex flex-col rounded-2xl overflow-hidden bg-surface border transition-colors duration-300 ${
-        active ? "border-gold shadow-gold-sm" : "border-line"
-      } h-full`}
+      className={`flex h-full flex-col overflow-hidden rounded-2xl border bg-[#111111] shadow-lg shadow-black/20 transition-all duration-300 ${
+        active ? "border-amber-400/60" : "border-white/10"
+      } hover:border-amber-400/50`}
     >
       <button
         type="button"
         onClick={() => hasImage && onImageClick?.(cert)}
         disabled={!hasImage}
-        className="aspect-[4/3] w-full bg-black/20 overflow-hidden"
+        className="aspect-[4/3] w-full overflow-hidden bg-[#171717]"
         aria-label={
           hasImage ? `View ${cert.title} certificate` : undefined
         }

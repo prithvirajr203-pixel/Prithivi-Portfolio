@@ -10,7 +10,7 @@ export default function CertificationVault() {
   return (
     <section
       id="certifications"
-      className="relative py-24 md:py-32 border-t border-line"
+      className="relative border-t border-line py-24"
     >
       <div className="section-max container-px">
 
@@ -26,8 +26,8 @@ export default function CertificationVault() {
             CERTIFICATION VAULT
           </p>
 
-          <h2 className="font-display text-4xl md:text-5xl text-offwhite mb-4">
-            Continuous learning
+          <h2 className="mb-4 font-display text-4xl font-bold tracking-tight text-offwhite md:text-5xl">
+            Continuous <span className="text-amber-400">learning</span>
           </h2>
 
           <p className="text-silver text-base leading-relaxed">
